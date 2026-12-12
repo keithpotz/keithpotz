@@ -2,7 +2,7 @@
 
 # Hi, I'm Keith 👋
 
-Software engineer and Navy veteran. B.S. in Computer Science from SNHU, now working on an M.S. in Computer Science (Software Engineering) at LSU.
+Software engineer and Navy veteran. B.S. in Computer Science from SNHU
 
 I build tools that hold up in the real world: crash reporting for C++ apps, a public election forecast that grades itself, and research into faster sorting on modern CPUs. I care about performance, reliability, and code that someone else can pick up and understand.
 
